@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "tool": "cleanup-desk",
+  "measured_at": "2026-12-12T03:48:10+00:00",
+  "source_revision": "18eeb2ffbd11185bd840784ef8492e9bd6d0a46a",
+  "settings": {
+    "loc_threshold": 1000
+  },
+  "file_ceilings": {
+    "scripts/self_improve.py": 1177,
+    "web/app.js": 3322
+  },
+  "ceilings": {
+    "hygiene.duplicate-block": 2,
+    "hygiene.orphan-script": 4,
+    "hygiene.stale-reference": 1,
+    "hygiene.unused-symbol": 4,
+    "pep.E501": 1,
+    "pep.format": 34
+  }
+}
